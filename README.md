@@ -147,7 +147,7 @@ for permissions, client-order-ID lifecycle, cancellations, and recovery.
 Thin adapters call the public async client APIs. Both transports expose the same
 validated tools and structured responses, with native MCP error signaling.
 Brokerage behavior, OAuth, and coordinated credential storage stay in
-`etrade-python>=1.1.1,<2`.
+`etrade-python>=1.1.3,<2`.
 
 Offline tests cover actual MCP messages and real client serialization with mocked
 broker HTTP. Built wheel/sdist checks run outside the checkout. These checks do

@@ -3,6 +3,14 @@
 Interfaces may change before 1.0; review release notes before upgrading a
 consuming harness.
 
+## 0.1.3
+
+### Fixed
+
+- Require `etrade-python>=1.1.3,<2` to inherit its `filelock>=4.3.0,<5` security
+  minimum.
+- Update the locked SDK to 1.1.3 and filelock to 4.3.3.
+
 ## 0.1.2
 
 ### Added
